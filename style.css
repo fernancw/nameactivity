@@ -1,0 +1,18 @@
+body {
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: white; 
+    font-family: 'Poppins', sans-serif;
+}
+
+.logo {
+    font-size: 5rem;
+    color: #0e8a69;
+    text-shadow: 
+        4px 4px 0px rgb(5, 61, 46),
+        6px 6px 0px #021a14;
+    letter-spacing: 4px;
+}
